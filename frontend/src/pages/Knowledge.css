@@ -1,0 +1,37 @@
+.sub-heading { font-size: 22px; font-weight: 700; color: var(--green-dark); margin-bottom: 20px; }
+.tips-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; }
+.tip-card { display: flex; flex-direction: column; gap: 8px; }
+.tip-emoji { font-size: 32px; }
+.tip-card h4 { font-size: 17px; font-weight: 700; color: var(--green-dark); }
+.tip-card p { font-size: 14px; color: var(--gray); line-height: 1.6; }
+
+.disease-filters { display: flex; flex-direction: column; gap: 16px; margin-bottom: 24px; }
+.search-input {
+  padding: 12px 16px;
+  border: 2px solid #e0e0e0;
+  border-radius: var(--radius);
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+.search-input:focus { border-color: var(--green-main); }
+.category-tabs { display: flex; gap: 8px; flex-wrap: wrap; }
+.tab {
+  padding: 8px 18px;
+  border: 2px solid #e0e0e0;
+  border-radius: 20px;
+  background: white;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+.tab.active { background: var(--green-main); color: white; border-color: var(--green-main); }
+.tab:hover:not(.active) { border-color: var(--green-main); color: var(--green-main); }
+
+.disease-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 20px; }
+.disease-card { display: flex; flex-direction: column; gap: 10px; }
+.disease-header { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+.disease-header h4 { font-size: 16px; font-weight: 700; color: var(--green-dark); }
+.disease-plant { font-size: 14px; color: var(--gray); }
+.disease-symptoms { display: flex; flex-wrap: wrap; gap: 6px; }
